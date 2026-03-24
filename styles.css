@@ -1,0 +1,260 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: #f8f6f1;
+  color: #1f2a33;
+}
+
+.hero {
+  background: linear-gradient(135deg, #ffd34d 0%, #ffe38c 100%);
+  padding: 2.5rem 1.25rem 2rem;
+  border-bottom: 4px solid #1d8fe1;
+}
+
+.hero-text {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #155b8a;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.subtitle {
+  max-width: 650px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-top: 0.75rem;
+}
+
+.wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.25rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.panel {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(31, 42, 51, 0.08);
+  padding: 1.25rem;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.small-text {
+  margin-top: 0.2rem;
+  color: #56616b;
+}
+
+.difficulty-buttons {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin: 1rem 0 1.25rem;
+}
+
+.difficulty-btn,
+.primary-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 0.85rem 1.2rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease, box-shadow 0.15s ease;
+}
+
+.difficulty-btn {
+  background: #e8eef2;
+  color: #22303a;
+}
+
+.difficulty-btn.active {
+  background: #1d8fe1;
+  color: #ffffff;
+}
+
+.primary-btn {
+  background: #1d8fe1;
+  color: #ffffff;
+  box-shadow: 0 8px 14px rgba(29, 143, 225, 0.25);
+}
+
+.difficulty-btn:hover,
+.primary-btn:hover {
+  transform: translateY(-2px);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(100px, 1fr));
+  gap: 0.75rem;
+}
+
+.stat-card {
+  background: #f3f8fb;
+  border-radius: 14px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.9rem;
+  color: #5a6772;
+  margin-bottom: 0.3rem;
+}
+
+.stat-card span:last-child {
+  font-weight: 800;
+  font-size: 1.4rem;
+}
+
+.message-box {
+  margin-top: 1rem;
+  background: #fff9df;
+  border-left: 6px solid #ffd34d;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+}
+
+.milestone-message {
+  margin-bottom: 0;
+  font-weight: 700;
+  color: #155b8a;
+}
+
+.legend {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.9rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.legend-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.legend-icon.clean {
+  background: #1d8fe1;
+}
+
+.legend-icon.pollution {
+  background: #3d4349;
+}
+
+.game-area {
+  position: relative;
+  min-height: 420px;
+  border-radius: 18px;
+  overflow: hidden;
+  background:
+    linear-gradient(to bottom, rgba(255,255,255,0.25), rgba(255,255,255,0)),
+    linear-gradient(to bottom, #9ad8ff 0%, #54b9f3 65%, #1d8fe1 100%);
+  border: 3px solid #d8eefb;
+}
+
+.drop,
+.pollution {
+  position: absolute;
+  user-select: none;
+  cursor: pointer;
+  animation: popIn 0.18s ease;
+}
+
+.drop {
+  font-size: 2rem;
+}
+
+.pollution {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #3d4349;
+  border: 3px solid #6b737b;
+}
+
+.end-screen {
+  margin-top: 1rem;
+  background: #f3f8fb;
+  border-radius: 14px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.footer {
+  margin-top: 1rem;
+  padding: 1.5rem 1.25rem 2rem;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 0.7rem;
+}
+
+.footer a {
+  color: #155b8a;
+  font-weight: 700;
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 700px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(100px, 1fr));
+  }
+
+  .game-area {
+    min-height: 360px;
+  }
+}

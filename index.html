@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>charity: water | Water Drop Rescue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">charity: water inspired game</p>
+      <h1>Water Drop Rescue</h1>
+      <p class="subtitle">
+        Collect clean water drops, avoid pollution, and reach your goal before time runs out.
+      </p>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <section class="panel controls-panel">
+      <div class="top-row">
+        <div>
+          <h2>Choose Difficulty</h2>
+          <p class="small-text">Each mode changes the goal, speed, and time limit.</p>
+        </div>
+        <button id="start-btn" class="primary-btn">Start Game</button>
+      </div>
+
+      <div class="difficulty-buttons">
+        <button class="difficulty-btn active" data-mode="easy">Easy</button>
+        <button class="difficulty-btn" data-mode="normal">Normal</button>
+        <button class="difficulty-btn" data-mode="hard">Hard</button>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-label">Score</span>
+          <span id="score">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Goal</span>
+          <span id="goal">10</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Time Left</span>
+          <span id="time-left">30</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Misses</span>
+          <span id="misses">0</span>
+        </div>
+      </div>
+
+      <div class="message-box">
+        <p id="mode-description">Easy mode: relaxed pace, lower goal, more time.</p>
+        <p id="milestone-message" class="milestone-message">Press Start Game to begin.</p>
+      </div>
+    </section>
+
+    <section class="panel game-panel">
+      <div class="legend">
+        <div class="legend-item"><span class="legend-icon clean"></span> Clean water = +1</div>
+        <div class="legend-item"><span class="legend-icon pollution"></span> Pollution = -1</div>
+      </div>
+
+      <div id="game-area" class="game-area" aria-label="Game area"></div>
+
+      <div id="end-screen" class="end-screen hidden">
+        <h2 id="end-title">Game Over</h2>
+        <p id="end-text"></p>
+        <button id="play-again-btn" class="primary-btn">Play Again</button>
+      </div>
+    </section>
+
+    <section class="panel mission-panel">
+      <h2>Why this game?</h2>
+      <p>
+        charity: water works to bring clean and safe water to people in need. This game turns that
+        mission into a simple challenge: collect clean drops and keep pollution out of the water supply.
+      </p>
+      <p>
+        The faster the mode, the more pressure you feel — which helps make the final version more engaging
+        and better connected to the mission.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Learn more and support the mission:</p>
+    <div class="footer-links">
+      <a href="https://www.charitywater.org/" target="_blank" rel="noopener noreferrer">charity: water website</a>
+      <a href="https://www.charitywater.org/donate" target="_blank" rel="noopener noreferrer">Donate to charity: water</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

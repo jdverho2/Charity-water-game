@@ -1,0 +1,33 @@
+PROJECT 6 WRITTEN ANSWERS
+
+1. Paste your complete game's URL here:
+PASTE YOUR GITHUB PAGES LINK HERE
+Example format: https://yourusername.github.io/repository-name
+
+1B. Did you complete any of the LevelUps?
+Yes. I added milestone messages that appear as the player reaches higher scores during the game. I also added simple sound effects using JavaScript tones when the player collects a clean water drop, clicks pollution, or finishes the game.
+
+2. Looking back at your first game ideas, how did they differ from your final deliverable? What stayed the same, and what evolved as you iterated? What would you do differently if you were to tackle a similar project?
+
+My original idea was very simple: I wanted a basic click game where the player would collect water drops and try to get a high score. That core idea stayed the same in the final version, but the finished game became much more polished and purposeful. As I kept working on it, I added difficulty modes so the pace and goal could change, which made the game feel more replayable. I also improved the visuals so it felt more connected to charity: water’s brand, especially through the color palette, the mission-focused text, and the footer links to the organization’s site and donation page.
+
+The biggest change was that I started thinking less about just “making it work” and more about the actual player experience. I added milestone messages, cleaner layout choices, and interactive elements that disappear from the DOM when clicked so the game feels more responsive and complete. If I were doing a similar project again, I would start by planning the game flow and features earlier before jumping into code. That would make it easier to organize my JavaScript and leave more time for testing and design improvements at the end.
+
+3. Interview question response
+Question chosen: How do you approach debugging or troubleshooting in projects?
+
+That’s a great question. When I troubleshoot a project, I try to stay systematic instead of changing random things and hoping something works. On this charity: water game project, I broke problems down into smaller parts and tested one thing at a time. For example, if an item was not showing up correctly or the score was not updating the way I expected, I would first check whether the element was being created, then whether the event listener was working, and then whether the variable values were changing properly. That made it a lot easier to find the exact point where something was breaking.
+
+I also learned that debugging is not just about fixing errors, it is about improving the overall experience. Once the basic game worked, I kept testing the timing, click behavior, and difficulty settings to make sure it actually felt playable. That process helped me turn a simple idea into something more polished, and it reminded me that being patient and methodical usually leads to better results than rushing.
+
+4. LinkedIn post
+
+Just finished building my charity: water inspired web game, Water Drop Rescue.
+
+This project started as a simple idea, but over time I kept iterating on it and turning it into something more complete. I added difficulty modes, milestone messages, sound effects, and stronger branding so the final game felt more polished and connected to the mission behind charity: water.
+
+One of the biggest things I learned from this project was how important iteration is. Getting the first version working was only the start. The real progress came from testing, refining the player experience, and making small improvements week after week.
+
+I am proud of how much more intentional my approach became by the end of the process. This project helped me strengthen my HTML, CSS, and JavaScript skills while also reminding me that good projects usually come from patience, feedback, and steady improvements.
+
+#webdevelopment #javascript #html #css #charitywater #studentprojects
